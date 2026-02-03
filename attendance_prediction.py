@@ -21,6 +21,14 @@ model.fit(X_train, y_train)
 
 # Prediction
 y_pred = model.predict(X_test)
+from sklearn.metrics import confusion_matrix, classification_report
+
+print("\nConfusion Matrix:")
+print(confusion_matrix(y_test, y_pred))
+
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred))
+
 
 # Accuracy
 accuracy = accuracy_score(y_test, y_pred)
